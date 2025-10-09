@@ -470,3 +470,871 @@ button:hover{
     .delete-btn:hover {
       background: darkred;
     } */
+
+   /*  12 NUMBER TASK */
+
+   /* h2{
+    text-align: center;
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+   }
+
+ ul{
+  list-style: none;
+  padding: 0;
+ }
+
+ li{
+  margin: 10px 0;
+  padding: 8px;
+  background-color: aqua;
+  width: 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+ }
+
+ .remove-btn{
+  background-color: white;
+  color: red;
+   border: none;
+   padding: 2px 6px;
+   border-radius: 50%;
+   cursor: pointer;
+ }
+
+ .remove-btn:hover {
+            background-color: darkred;
+            color: white;
+        }
+
+
+  li:hover{
+    background-color: antiquewhite;
+  } */
+
+
+  /*  13 NUMBER TASK */
+
+  /* .star {
+    font-size: 40px;
+    color: gray;
+    cursor: pointer;
+    margin: 5px;
+    padding: 10p;
+    justify-content: center;
+    
+    
+}
+.star.gold {
+    color: gold;
+    
+}
+#star-container{
+  background-color: antiquewhite;
+  margin: auto;
+   width: 236px;
+} */
+
+/*  14 NUMBER TASK */
+/* h2{
+  text-align: center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  border-bottom: 1px solid red;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+   
+}
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+    background-color: bisque;
+    border-radius: 10px;
+    border: none;
+   
+}
+.remove-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 2px 6px;
+    border-radius: 3px;
+} */
+
+
+  /*  15 NUMBER TASK */
+
+  /* #ag-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px;
+    border: 2px solid #ddd;
+    width: 300px;
+  }
+  .tag {
+  background-color: #007bff;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tag span {
+  cursor: pointer;
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 50%;
+  padding: 0 5px;
+} */
+
+/*  16 NUMBER TASK */
+/* .navbar {
+  display: flex;
+  gap: 20px;
+  background-color: #f0f0f0;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: black;
+  padding-bottom: 5px;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #007bff;
+}
+
+.nav-link.active {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background-color: #007bff;
+  border-radius: 2px;
+} */
+
+
+   /* 17 NUMBER TASK  */
+
+   /* .progress-container {
+  width: 100%;
+  max-width: 400px;
+  height: 25px;
+  background-color: #ddd;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 100%;
+  background-color: #4caf50;
+  transition: width 0.4s ease;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#progress-text {
+  font-weight: bold;
+  margin-top: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+} */
+
+   /* 18 NUMBER TASK  */
+   /* .password-container {
+  position: relative;
+  width: 250px;
+}
+
+#password {
+  width: 100%;
+  padding: 10px 35px 10px 10px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+#toggleIcon {
+  position: absolute;
+  right: 10px;
+  top: 8px;
+  cursor: pointer;
+  font-size: 20px;
+  user-select: none;
+} */
+
+/* 19 NUMBER TASK */
+
+/* .profile-container {
+  position: absolute;
+  display: inline-block;
+}
+
+#avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #007bff;
+}
+.dropdown {
+  display: none;
+  
+  right: 0;
+  margin-top: 10px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 150px;
+  overflow: hidden;
+  z-index: 100;
+}
+
+.dropdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown li {
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.dropdown li:hover {
+  background-color: #007bff;
+  color: white;
+} */
+
+
+/* 20 NUMBER TASK */
+
+/* #messageBanner {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4caf50;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none; 
+}
+
+#messageBanner.show {
+  opacity:2;
+} */
+
+
+/* 21 NUMBER TASK */
+
+/* #searchBox{
+  width: 250px;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 2px solid red;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+#contactList{
+  padding: 5px;
+  list-style: none;
+  font-family:Arial, Helvetica, sans-serif;
+  font-size: 20px ;
+
+}
+#contactList li:hover {
+  background-color: #f0f8ff;
+  width: 250px;
+} */
+
+/* 22 NUMBER TASK */
+
+/* ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 5px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.2);
+  margin-right: 8px;
+  
+} */
+
+
+/* 23 NUMBER TASK */
+
+/* label {
+  font-size: 18px;
+  margin-bottom: 5px;
+  display: block;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+
+#priceDisplay {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 20px;
+  color: green;
+}
+
+p{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+} */
+
+/* 24 NUMBER TASK */
+/* h2{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+label{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+input[type="range"] {
+  width: 300px;
+  margin-top: 10px;
+}
+
+#volumeValue {
+  font-weight: bold;
+  color: #007bff;
+  
+} */
+
+/* 25 NUMBER TASK */
+/* .form-step {
+  display: none;
+}
+
+.form-step.active {
+  display: block;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+h2{
+  font-family: Arial, Helvetica, sans-serif;
+}
+h3{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+label{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+} */
+
+/* 26 NUMBER TASK */
+
+
+/* .modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5); 
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+h3{
+  font-family: Arial, Helvetica, sans-serif;
+}
+p{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.modal-content {
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 8px;
+  width: 350px;
+  text-align: center;
+  position: relative;
+}
+
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button {
+  padding: 8px 20px;
+  margin-top: 10px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+input[type="email"] {
+  width: 80%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+} */
+
+/* 27 NUMBER TASK */
+
+ /* body { font-family: Arial, sans-serif; padding: 30px; background:#93a7c5;}
+ h2{
+  color: aqua;
+ }
+
+ #task{
+  list-style: none;
+  padding: 0;
+  max-width: 480px;
+  margin-top: 12px ;
+ }
+ #task{
+   display:flex;
+      align-items:center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      background: white;
+      border-radius: 6px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+ }
+ .label { flex: 1; padding-right: 12px; }
+    .controls { display:flex; gap:6px; }
+    .btn {
+      border: none;
+      background: #e9eef8;
+      padding: 6px 9px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .btn:hover:not(:disabled) { background:#d6e2ff; }
+    .up { transform: translateY(-1px); }
+    .down { transform: translateY(1px); }
+
+    p.hint { color:#666; font-size:14px; margin-top: 10px; } */
+
+    /* 28 NUMBER TASK */
+
+     /* .tab-container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+      overflow: hidden;
+    }
+
+     .tab-header {
+      display: flex;
+      background: #e9eef5;
+      border-bottom: 1px solid #ccc;
+      padding: 10px;
+      gap: 10px;
+      
+    }
+
+    .tab-header button {
+      flex: 1;
+      padding: 12px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+
+     .tab-header button:hover {
+      background: #dbe4f0;
+    }
+
+     .tab-header button.active {
+      background: white;
+      font-weight: bold;
+      color: #007bff;
+      border-bottom: 2px solid #007bff;
+    }
+
+     .tab-content {
+      padding: 20px;
+      display: none;
+      animation: fadeIn 0.4s ease;
+    }
+
+      .tab-content.active {
+      display: block;
+    }
+
+     @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    } */
+
+     /* 29 NUMBER TASK */
+      /* body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .code-box {
+      background: #222;
+      color: #00ff90;
+      padding: 15px;
+      border-radius: 8px;
+      width: 400px;
+      margin: auto;
+      font-family: Consolas, monospace;
+      position: relative;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      background: #007bff;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #005fcc;
+    } */
+
+    /* 30 NUMBER TASK */
+/* 
+     body {
+      font-family: Arial, sans-serif;
+      background: #f3f6fa;
+      margin: 0;
+      padding: 0;
+    }
+h2{
+  text-align: center;
+  padding: 20px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.container{
+  margin: auto;
+  padding: 20px;
+  max-width: 600px;
+}
+
+ .post {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 20px;
+      transition: 0.3s;
+    }
+
+     .post:hover {
+      transform: translateY(-3px);
+    }
+
+    .loader {
+      text-align: center;
+      color: #555;
+      font-size: 18px;
+      padding: 20px;
+      display: none;
+    } */
+
+    /* 31 NUMBER TASK  */
+     /* body {
+      font-family: Arial, sans-serif;
+      background: #f3f6fb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .calculator {
+      background: white;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      width: 320px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    select, input[type="radio"] {
+      margin-top: 5px;
+    }
+
+    .total {
+      margin-top: 20px;
+      padding: 12px;
+      background: #e9f5e9;
+      border-radius: 6px;
+      font-size: 18px;
+      text-align: center;
+      font-weight: bold;
+      color: #007b00;
+    } */
+
+    /* 32 NUMBER TASK  */
+
+    /* body{
+      background-color: lab(96.18% -2.56 7.21);
+            height: 100vh;
+            justify-content: center;
+      align-items: center;
+
+    }
+
+    h2{
+      font-family: Arial, Helvetica, sans-serif;
+      text-align: center;
+      color: hsl(160, 100%, 2%);
+    }
+    .converter{
+      background: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px ;
+      width: 300px;
+      text-align: center;
+    }
+      input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      text-align: left;
+    } */
+
+    /* 33 NUMBER TASK  */
+       /* body {
+      font-family: Arial, sans-serif;
+      background: #f4f6fb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .timer-container {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .countdown {
+      font-size: 36px;
+      font-weight: bold;
+      color: #d32f2f;
+    } */
+
+
+     /* 35 NUMBER TASK  */
+ /* body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .bmi-calculator {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    width: 320px;
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+  }
+
+  input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    box-sizing: border-box;
+  }
+
+  .result {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+  }
+      */
+  
+
+      /* 36 NUMBER TASK  */
+        /* body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #2c3e50;
+    color: #fff;
+    padding-top: 60px;
+    transition: transform 0.3s ease;
+  }
+
+  .sidebar.collapsed {
+    transform: translateX(-100%);
+  }
+
+  .sidebar a {
+    display: block;
+    padding: 15px 20px;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+
+  .sidebar a:hover {
+    background-color: #34495e;
+  }
+
+  
+  .main {
+    margin-left: 250px;
+    padding: 20px;
+    transition: margin-left 0.3s ease;
+  }
+
+  .main.expanded {
+    margin-left: 0;
+  }
+
+  
+  .hamburger {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: #2c3e50;
+    cursor: pointer;
+    z-index: 1000;
+  } */
